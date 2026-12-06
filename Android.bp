@@ -61,7 +61,7 @@ cc_binary {
     static_libs: ["libgptf"],
     visibility: [
         "//build/make/tools/otatools_package",
-        "//device/google/desktop/common/layout",
+        "//device/google/desktop/common/layout:__subpackages__",
         "//vendor:__subpackages__",
         "//visibility:any_system_partition",
     ],
